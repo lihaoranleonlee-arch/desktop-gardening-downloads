@@ -1,8 +1,8 @@
 # Desktop Gardening Downloads
 
-[Download the latest Windows release](https://github.com/lihaoranleonlee-arch/desktop-gardening-downloads/releases/latest)
+[Download Desktop Gardening for Windows or macOS](https://github.com/lihaoranleonlee-arch/desktop-gardening-downloads/releases/latest)
 
-Download the setup EXE or portable ZIP under Assets. SHA-256 checksums are provided. Windows may warn that the installer is unsigned. Existing local saves are preserved.
+Choose the Windows installer or portable ZIP, or the macOS Preview ZIP, under Assets. The macOS Preview targets macOS 13 or later on Apple silicon and Intel. Installation and first-launch help are on the release page. SHA-256 checksums are provided.
 
 This repository contains release information only. GitHub's automatically generated source archives contain this README, not the application source.
 
